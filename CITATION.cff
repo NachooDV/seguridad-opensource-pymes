@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Si usas esta guía o estos scripts, por favor cita el proyecto."
+title: "Seguridad open source para organizaciones con recursos limitados"
+abstract: "Guía práctica y scripts para fortalecer la infraestructura de seguridad de pymes, colegios, ONG y municipios pequeños con Linux y software libre."
+authors:
+  - family-names: "de la Vega Quintana"
+    given-names: "Ignacio"
+date-released: "2026-12-13"
+version: "0.1.0"
+license: "MIT"
+license-url: "https://opensource.org/licenses/MIT"
+repository-code: "https://github.com/TU_USUARIO/seguridad-opensource-pymes"
+keywords:
+  - ciberseguridad
+  - software libre
+  - pymes
+  - pfSense
+  - Suricata
+  - Zabbix
+  - ClamAV
+  - restic
+  - Lynis

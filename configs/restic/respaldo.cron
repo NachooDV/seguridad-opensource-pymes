@@ -1,0 +1,6 @@
+# /etc/cron.d/respaldo-restic
+# Respaldo diario a la 01:30. Ajusta la ruta del script si es necesario.
+
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+30 1 * * * root /usr/local/bin/respaldo-restic.sh >> /var/log/respaldo.log 2>&1

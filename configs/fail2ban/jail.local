@@ -1,0 +1,14 @@
+# /etc/fail2ban/jail.local
+# Ajusta ignoreip a las IP de administración y monitoreo.
+# Aplica con: sudo systemctl enable --now fail2ban
+
+[DEFAULT]
+bantime = 10m
+findtime = 10m
+maxretry = 4
+ignoreip = 127.0.0.1/8 192.168.20.11
+
+[sshd]
+enabled = true
+mode = aggressive
+backend = systemd
